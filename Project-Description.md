@@ -52,6 +52,8 @@ their parentheses, curly braces, or square brackets might not match up.
 
 I plan to have a set of commands for users to specify a logic symbol.
 The user can cause a compile-time error if they try to invoke a logic symbol by a command that is not recognized.
+If the user tries to draw a node that has more than two children, this should cause a compile-time error.
+Since tableau trees are all binary trees, maybe the syntax can be designed such that attempting to draw trees that is not a binary tree could be a syntax error instead.
 The program can write to an output file or an output stream to notify the user of syntax and compile-time errors.
 
 Run-time errors can result in malformed trees.
