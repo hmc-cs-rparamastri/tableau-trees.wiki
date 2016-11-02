@@ -1,3 +1,3 @@
-Critique by: _replace with your name_
+Critique by: Daniel Sonner
 
-_replace with critique_
+I like your idea and I think it could be very useful.  I definitely have suffered the annoyance of using either an image editting software or google docs and screenshotting in order to make tableau's for CS 81.  I really liked your idea of evaluation method of giving a person a tableau and having them draw it and compare that experience to other ways of making the tableau on the computer.This seems like a very honest and accurate way to do the evaluation.
