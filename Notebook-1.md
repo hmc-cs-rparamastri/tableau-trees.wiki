@@ -94,10 +94,12 @@ I also realize that it's better design to enforce that the user specify that the
 
 I've been drawing some trees using the Python graphviz package.
 I managed to replicate some tableau trees I drew for CS 81.
+
 [[images/python_graphviz.png]]
 
 The package handles unicode characters, so I don't need to take an extra step to accept unicode input.
 The font doesn't look very good, but that's not a very high priority.
+I should also italicize the variables.
 Ideally, the first line of nodes with the same parent should be on the same level.
 
 ## Questions
