@@ -71,6 +71,10 @@ you?**
 
 I would appreciate help if somebody has experience in PLY.
 
+For my intermediate representation, I plan to have a list of nodes and a list of tuples which specifies the edges between nodes.
+The tuples would contain indices of the nodes in the list.
+Do you notice any problems with this IR?
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
 
