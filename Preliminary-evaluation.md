@@ -37,6 +37,10 @@ In addition to that error, warning messages suggesting line breaks would be help
 It would also be helpful if the program can do some parentheses matching and alert users if they have an unpaired parenthesis.
 The program still prints out `Drew to <file>`, even when an error is thrown, which should not happen.
 
+A more minor issue, one tester would default to using backslash as the escape character for symbols out of habit from LaTeX.
+I realize that it might be annoying for people to use this DSL if they are used to LaTeX, so I might switch the escape character to backslash.
+People probably strongly associate backslash with escape character than they associate the specific commands `\lnot`,`\lor`, etc. with logic symbols.
+
 ## Evaluation plan
 In my evaluation plan I said I would test the project by drawing weird trees and doing user testing.
 I still need to test the design with someone who has used a LaTeX package for trees before to see how it fares in comparison.
