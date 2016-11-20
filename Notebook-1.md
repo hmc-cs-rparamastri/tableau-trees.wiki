@@ -15,18 +15,13 @@ Jon also pointed out that there are more esoteric symbols that a user might want
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
-
 ### Design
 I know that I want a syntax that somehow reflect the structure of the tree, unlike DOT syntax where the structure is not apparent.
 After reading the documentation for LaTeX packages for trees, I decided that each node and its subtrees would be grouped by square brackets, similar to most of the packages I researched. 
 So for drawing
-**TODO:** insert tree.
+
+[[images/81_tree.png]]
+
 the code would be
 ```
 [
@@ -99,9 +94,12 @@ I also realize that it's better design to enforce that the user specify that the
 
 I've been drawing some trees using the Python graphviz package.
 I managed to replicate some tableau trees I drew for CS 81.
-**TODO:** insert tree image
+
+[[images/python_graphviz.png]]
+
 The package handles unicode characters, so I don't need to take an extra step to accept unicode input.
 The font doesn't look very good, but that's not a very high priority.
+I should also italicize the variables.
 Ideally, the first line of nodes with the same parent should be on the same level.
 
 ## Questions
