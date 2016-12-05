@@ -7,6 +7,8 @@ I decided to just add warnings instead of modifying the language.
 
 ## Description
 
+I fixed the ambiguous grammar.
+
 I restructured how the program determines the structure of the tree.
 Hopefully, the code is much clearer now.
 
