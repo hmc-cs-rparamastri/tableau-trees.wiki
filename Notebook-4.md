@@ -7,7 +7,7 @@ I decided to just add warnings instead of modifying the language.
 
 ## Description
 
-I fixed the ambiguous grammar.
+I implemented user-defined symbols and fixed the ambiguous grammar.
 
 I restructured how the program determines the structure of the tree.
 Hopefully, the code is much clearer now.
@@ -34,4 +34,4 @@ It would be great if they could go over some error messages and tell me if they 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
 
-Around 5 hours.
+Around 3 hours. Counting the week before, then it's around 10 hours.
