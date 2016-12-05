@@ -2,22 +2,17 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+Last week's critique persuaded me to keep the `;` delimiter for newlines.
+I decided to just add warnings instead of modifying the language.
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+I restructured how the program determines the structure of the tree.
+Hopefully, the code is much clearer now.
+
+I added a lot of error messages and warnings, for various scenarios a user might run into.
+
+I also used PyInstaller to get an executable, which seems to be the easiest way for a user to use the language.
 
 ## Questions
 
@@ -25,8 +20,16 @@ design process.
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+I still need to draw weird trees to see if the program can handle them.
+
+I should probably do more user testing to see if I missed any common errors.
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+It would be great if they could go over some error messages and tell me if they are helpful in debugging.
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+Around 5 hours.
