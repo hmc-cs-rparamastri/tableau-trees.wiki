@@ -1,6 +1,6 @@
 Critique by: _Daniel Sonner_
 
-I wasn't quite able to get the executable to work, although perhaps it has to do with not having python 3. I thought your list of things left to do on the project looked very reasonable. I'm not quite sure which error messages you are referring to but skimming the code the ones I see look reasonable. Looking at [an example program](https://github.com/hmc-cs-rparamastri/tableau-trees/blob/master/example/implies.wyl) I like the design. I have python 3 installed under the python3 command (python just does python2). The error message I get says:
+I wasn't quite able to get the executable to work, although perhaps it has to do with my python 3 setup... I thought your list of things left to do on the project looked very reasonable. I'm not quite sure which error messages you are referring to but skimming the code the ones I see look reasonable. Looking at [an example program](https://github.com/hmc-cs-rparamastri/tableau-trees/blob/master/example/implies.wyl) I like the design. I have python 3 installed under the python3 command (python just does python2). The error message I get says:
 
 ```
 Generating LALR tables
