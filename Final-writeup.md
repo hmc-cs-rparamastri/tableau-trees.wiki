@@ -113,7 +113,7 @@ The simplest way to use the language is to only describe a tree.
 ```
 describes
 
-![implies.wyl](../images/implies.png)
+[[images/implies.png]]
 
 A user can also override existing symbols.
 ```
@@ -136,7 +136,7 @@ use ⇒ for $implies instead
 The only difference is the addition of the first line.
 This then produces
 
-![new_implies.wyl](../images/new_implies.png)
+[[images/new_implies.png]]
 
 # Implementation
 The language is an external DSL implemented in Python 3.
