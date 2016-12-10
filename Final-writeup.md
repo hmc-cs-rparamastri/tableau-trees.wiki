@@ -117,7 +117,6 @@ describes
 
 A user can also override existing symbols.
 ```
-
 use ⇒ for $implies instead
 >(A$implies B) $and (B $implies C)$check;
  $not (A $implies C)$check;
